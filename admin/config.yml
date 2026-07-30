@@ -1,0 +1,40 @@
+backend:
+  name: git-gateway
+  branch: main
+
+publish_mode: simple
+media_folder: "content/uploads"
+public_folder: "/content/uploads"
+
+collections:
+  - name: "site"
+    label: "Sayt"
+    files:
+      - name: "settings"
+        label: "Loyihalar va dizayn"
+        file: "content/site.json"
+        fields:
+          - label: "Rang sxemasi"
+            name: "theme"
+            widget: "object"
+            collapsed: false
+            fields:
+              - { label: "Fon rangi", name: "bg", widget: "color", default: "#F3F1EA" }
+              - { label: "Matn rangi", name: "ink", widget: "color", default: "#121110" }
+              - { label: "Urg'u (accent) rangi", name: "accent", widget: "color", default: "#E6371F" }
+
+          - label: "Loyihalar (Selected Work)"
+            name: "projects"
+            widget: "list"
+            summary: "{{fields.title}} — {{fields.year}}"
+            fields:
+              - { label: "ID (bo'sh joysiz, lotincha, masalan: yangi-loyiha)", name: "id", widget: "string" }
+              - { label: "Tartib raqami va yil (masalan: 007 — 2025)", name: "index", widget: "string" }
+              - { label: "Sarlavha", name: "title", widget: "string" }
+              - { label: "Kategoriya", name: "category", widget: "string" }
+              - { label: "Yil", name: "year", widget: "string" }
+              - { label: "Tavsif", name: "desc", widget: "text" }
+              - { label: "Rol", name: "role", widget: "string" }
+              - { label: "Teglar", name: "tags", widget: "list" }
+              - { label: "Fon rangi (rasm bo'lmasa shu ishlatiladi)", name: "color", widget: "color", default: "#1B1B1B" }
+              - { label: "Poster / rasm (ixtiyoriy)", name: "image", widget: "image", required: false }
