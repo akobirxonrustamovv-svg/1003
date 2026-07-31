@@ -6,76 +6,114 @@
   },
   "projects": [
     {
-      "id": "rahmatpos",
-      "index": "001 — 2024",
-      "title": "RahmatPOS",
-      "category": "Fintech · Brand & Social",
-      "year": "2024",
-      "desc": "To'lov terminallari kompaniyasi uchun brend tizimi va ijtimoiy tarmoq kontenti — mixed payments, avtomatlashtirish va IKPU muvofiqligi mavzularidagi karusel postlar.",
-      "role": "Art Direction, Social Content",
-      "tags": ["Brand System", "Social Carousel", "Midjourney"],
       "color": "#1B1B1B",
-      "image": ""
+      "desc": "To'lov terminallari kompaniyasi uchun brend tizimi va ijtimoiy tarmoq kontenti — mixed payments, avtomatlashtirish va IKPU muvofiqligi mavzularidagi karusel postlar.",
+      "index": "001 — 2024",
+      "role": "Art Direction, Social Content",
+      "title": "RahmatPOS",
+      "tags": [
+        "Brand System",
+        "Social Carousel",
+        "Midjourney"
+      ],
+      "id": "rahmatpos",
+      "image": "",
+      "year": "2024",
+      "category": "Fintech · Brand & Social"
     },
     {
-      "id": "neoline",
-      "index": "002 — 2024",
-      "title": "Neoline",
-      "category": "Campaign · Motion",
-      "year": "2024",
-      "desc": "Yo'l harakati qoidabuzarliklari va jarima oqibatlari haqidagi kampaniya — o'zbek tilidagi copywriting va motion graphics kontsepti bilan.",
-      "role": "Campaign Direction, Copy",
-      "tags": ["Campaign", "Motion Concept", "Copywriting"],
       "color": "#3A2A22",
-      "image": ""
-    },
-    {
-      "id": "noyob",
-      "index": "003 — 2024",
-      "title": "NOYOB",
-      "category": "Digital Store",
+      "desc": "Yo'l harakati qoidabuzarliklari va jarima oqibatlari haqidagi kampaniya — o'zbek tilidagi copywriting va motion graphics kontsepti bilan.",
+      "index": "002 — 2024",
+      "role": "Campaign Direction, Copy",
+      "title": "Neoline",
+      "tags": [
+        "Campaign",
+        "Motion Concept",
+        "Copywriting"
+      ],
+      "id": "neoline",
+      "image": "",
       "year": "2024",
-      "desc": "Poster va kiyim do'koni uchun raqamli tajriba — interaktiv canvas fizikasi, 3D kiyim ko'ruvchi va Web Audio API asosidagi muhit tovushlari.",
-      "role": "Product Design, Front-end",
-      "tags": ["E-commerce", "3D Viewer", "Interaction"],
+      "category": "Campaign · Motion"
+    },
+    {
       "color": "#26241E",
-      "image": ""
+      "desc": "Poster va kiyim do'koni uchun raqamli tajriba — interaktiv canvas fizikasi, 3D kiyim ko'ruvchi va Web Audio API asosidagi muhit tovushlari.",
+      "index": "003 — 2024",
+      "role": "Product Design, Front-end",
+      "title": "NOYOB",
+      "tags": [
+        "E-commerce",
+        "3D Viewer",
+        "Interaction"
+      ],
+      "id": "noyob",
+      "image": "",
+      "year": "2024",
+      "category": "Digital Store"
     },
     {
-      "id": "encompass",
-      "index": "004 — 2023",
-      "title": "Encompass",
-      "category": "World Bank · Documentation",
-      "year": "2023",
-      "desc": "Samarqand viloyati Oqdaryo tumanidagi ayol tadbirkorlar uchun o'nlab biznes-rejalarni standartlashtirish va tuzatish loyihasi.",
-      "role": "Document Design, DOCX Engineering",
-      "tags": ["World Bank", "Business Plans", "Structure"],
       "color": "#1E2A22",
-      "image": ""
+      "desc": "Samarqand viloyati Oqdaryo tumanidagi ayol tadbirkorlar uchun o'nlab biznes-rejalarni standartlashtirish va tuzatish loyihasi.",
+      "index": "004 — 2023",
+      "role": "Document Design, DOCX Engineering",
+      "title": "Encompass",
+      "tags": [
+        "World Bank",
+        "Business Plans",
+        "Structure"
+      ],
+      "id": "encompass",
+      "image": "",
+      "year": "2023",
+      "category": "World Bank · Documentation"
     },
     {
-      "id": "gruz54",
-      "index": "005 — 2023",
-      "title": "Gruz 54",
-      "category": "Detective Thriller · Film Poster",
-      "year": "2023",
-      "desc": "Salom TV detektiv-triller seriali uchun poster kontsepti — kinematografik detal, rang gradatsiyasi va fazoviy aniqlikka alohida e'tibor bilan.",
-      "role": "Poster Concept, Prompting",
-      "tags": ["Film Poster", "Midjourney", "Color Grading"],
       "color": "#1E1E2A",
-      "image": ""
+      "desc": "Salom TV detektiv-triller seriali uchun poster kontsepti — kinematografik detal, rang gradatsiyasi va fazoviy aniqlikka alohida e'tibor bilan.",
+      "index": "005 — 2023",
+      "role": "Poster Concept, Prompting",
+      "title": "Gruz 54",
+      "tags": [
+        "Film Poster",
+        "Midjourney",
+        "Color Grading"
+      ],
+      "id": "gruz54",
+      "image": "",
+      "year": "2023",
+      "category": "Detective Thriller · Film Poster"
     },
     {
-      "id": "shumbola",
-      "index": "006 — 2023",
-      "title": "Shum Bola",
-      "category": "1977 · Restoration Series",
-      "year": "2023",
-      "desc": "1977-yilgi o'zbek filmi uchun qayta tiklangan poster seriyasi — original davr ruhini saqlagan holda zamonaviy kompozitsiya.",
-      "role": "Poster Concept, Prompting",
-      "tags": ["Film Poster", "Restoration", "Typography"],
       "color": "#2A1E1E",
-      "image": ""
+      "desc": "1977-yilgi o'zbek filmi uchun qayta tiklangan poster seriyasi — original davr ruhini saqlagan holda zamonaviy kompozitsiya.",
+      "index": "006 — 2023",
+      "role": "Poster Concept, Prompting",
+      "title": "Shum Bola",
+      "tags": [
+        "Film Poster",
+        "Restoration",
+        "Typography"
+      ],
+      "id": "shumbola",
+      "image": "",
+      "year": "2023",
+      "category": "1977 · Restoration Series"
+    },
+    {
+      "color": "#000000",
+      "desc": "POSTIR NO-ODATIY",
+      "index": "08",
+      "role": "LIKE THIS ONE",
+      "title": "CRUELLA",
+      "tags": [
+        "INSTAGRAM UCHUN"
+      ],
+      "id": "CRUELLA POSTIR",
+      "image": "/content/uploads/frame-3.png",
+      "year": "2019",
+      "category": "POSTIR"
     }
   ]
 }
