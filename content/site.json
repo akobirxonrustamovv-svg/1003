@@ -6,22 +6,6 @@
   },
   "projects": [
     {
-      "color": "#1B1B1B",
-      "desc": "To'lov terminallari kompaniyasi uchun brend tizimi va ijtimoiy tarmoq kontenti — mixed payments, avtomatlashtirish va IKPU muvofiqligi mavzularidagi karusel postlar.",
-      "index": "001 — 2024",
-      "role": "Art Direction, Social Content",
-      "title": "RahmatPOS",
-      "tags": [
-        "Brand System",
-        "Social Carousel",
-        "Midjourney"
-      ],
-      "id": "rahmatpos",
-      "image": "",
-      "year": "2024",
-      "category": "Fintech · Brand & Social"
-    },
-    {
       "color": "#3A2A22",
       "desc": "Yo'l harakati qoidabuzarliklari va jarima oqibatlari haqidagi kampaniya — o'zbek tilidagi copywriting va motion graphics kontsepti bilan.",
       "index": "002 — 2024",
@@ -114,6 +98,20 @@
       "image": "/content/uploads/frame-3.png",
       "year": "2019",
       "category": "POSTIR"
+    },
+    {
+      "color": "#000000",
+      "desc": "O'ZIM HOHLAGAN NATIJAM SHU BILAN BO'LISHMOQCHIMAN\n",
+      "index": "01",
+      "role": "PHOTOSHOP VA FIGMA",
+      "title": "ODYSSY POSTIR",
+      "tags": [
+        "AR-3636"
+      ],
+      "id": "ODYSSEY",
+      "image": "/content/uploads/odyessey-postir.png",
+      "year": "2026",
+      "category": "KINO POSTIR"
     }
   ]
 }
